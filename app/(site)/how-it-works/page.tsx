@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "How it works",
   description:
-    "Follow the Afterloop after-sales journey from customer request through purchase verification, resolution, fulfilment and completion.",
+    "Follow the ResolvDeck after-sales journey from customer request through purchase verification, resolution, fulfilment and completion.",
   path: "/how-it-works",
 });
 
@@ -54,7 +54,7 @@ export default function HowItWorksPage() {
             From the first complaint to a verified resolution.
           </h1>
           <p className="mt-5 text-lg text-slate">
-            Afterloop is designed to coordinate after-sales work as one case. Customers
+            ResolvDeck is designed to coordinate after-sales work as one case. Customers
             raise the issue. AI assists with verification and recommendation. The
             business keeps policy control, and partners carry out approved fulfilment.
           </p>

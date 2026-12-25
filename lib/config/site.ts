@@ -1,5 +1,5 @@
 export const site = {
-  name: "Afterloop",
+  name: "ResolvDeck",
   tagline: "The sale is just the beginning.",
   description:
     "AI-powered after-sales management for warranty claims, product returns, repairs, replacements and refunds.",

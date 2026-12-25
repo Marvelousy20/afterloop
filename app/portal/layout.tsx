@@ -16,7 +16,7 @@ export default function PortalLayout({ children }: { children: React.ReactNode }
         <div className="mx-auto flex w-full max-w-3xl items-center justify-between px-4 py-4">
           <Logo />
           <Link href="/" className="text-sm font-medium text-slate hover:text-ink">
-            Afterloop home
+            ResolvDeck home
           </Link>
         </div>
       </header>

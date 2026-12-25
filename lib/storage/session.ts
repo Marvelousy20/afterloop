@@ -1,4 +1,4 @@
-const PREFIX = "afterloop.";
+const PREFIX = "resolvdeck.";
 const listeners = new Set<() => void>();
 const snapshots = new Map<string, { raw: string | null; value: unknown }>();
 
@@ -38,7 +38,7 @@ export function clearSession(key: string): void {
   emit();
 }
 
-export function clearAllAfterloopSession(): void {
+export function clearAllResolvDeckSession(): void {
   if (typeof window === "undefined") return;
   const keys = Object.keys(sessionStorage).filter((key) => key.startsWith(PREFIX));
   for (const key of keys) sessionStorage.removeItem(key);

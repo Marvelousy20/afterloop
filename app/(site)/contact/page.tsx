@@ -1,10 +1,11 @@
 import { ContactForm } from "@/components/marketing/contact-form";
+import { contact } from "@/lib/config/contact";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Contact us",
   description:
-    "Contact Afterloop about sales, integration, support or privacy. Prepare an enquiry for your after-sales operation.",
+    "Contact ResolvDeck about sales, integration, support or privacy. Email care@resolvdeck.com or prepare an enquiry for your after-sales operation.",
   path: "/contact",
 });
 
@@ -17,8 +18,11 @@ export default function ContactPage() {
           <h1 className="mt-3 text-4xl md:text-5xl">Tell us how after-sales works in your business.</h1>
           <p className="mt-5 text-lg text-slate">
             Use this form for sales, integration, support or privacy questions.
-            Preparing an enquiry creates a draft you can copy. This website does not
-            send the message.
+            Preparing an enquiry opens an email draft to{" "}
+            <a className="font-medium text-violet" href={`mailto:${contact.email}`}>
+              {contact.email}
+            </a>
+            . This website does not send the message.
           </p>
           <div className="mt-8 space-y-4">
             {[

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Field, Input, Select, Textarea } from "@/components/ui/field";
 import { contact, enquiryTopics } from "@/lib/config/contact";
+import { site } from "@/lib/config/site";
 import { isEmail, required } from "@/lib/validation";
 
 type Errors = Partial<Record<"name" | "email" | "company" | "topic" | "message", string>>;
@@ -18,10 +19,12 @@ export function ContactForm() {
   const [draft, setDraft] = useState("");
   const [copied, setCopied] = useState(false);
 
+  const topicLabel = enquiryTopics.find((item) => item.value === topic)?.label ?? topic;
+
   const mailto = useMemo(() => {
     if (!contact.email || !draft) return null;
-    return `mailto:${contact.email}?subject=${encodeURIComponent(`Afterloop ${topic} enquiry`)}&body=${encodeURIComponent(draft)}`;
-  }, [draft, topic]);
+    return `mailto:${contact.email}?subject=${encodeURIComponent(`${site.name} ${topicLabel} enquiry`)}&body=${encodeURIComponent(draft)}`;
+  }, [draft, topicLabel]);
 
   function validate(): Errors {
     const next: Errors = {};
@@ -44,7 +47,6 @@ export function ContactForm() {
     setErrors(next);
     setCopied(false);
     if (Object.keys(next).length) return;
-    const topicLabel = enquiryTopics.find((item) => item.value === topic)?.label ?? topic;
     setDraft(
       [
         `Name: ${name.trim()}`,
@@ -102,19 +104,22 @@ export function ContactForm() {
         <div className="rounded-[12px] border border-line bg-porcelain p-4">
           <p className="text-sm font-semibold">Enquiry draft</p>
           <p className="mt-1 text-sm text-slate">
-            Copy this enquiry and send it through your usual business channel. The
-            form prepares the draft; it does not send the message.
+            Open this draft in your email app to send it to {contact.email}. The
+            form prepares the message; it does not send it.
           </p>
           <pre className="mt-3 whitespace-pre-wrap font-sans text-sm text-ink">{draft}</pre>
           <div className="mt-4 flex flex-wrap gap-3">
+            {mailto ? (
+              <a
+                className="inline-flex min-h-11 items-center rounded-xl bg-violet px-4 text-sm font-semibold text-white"
+                href={mailto}
+              >
+                Email {contact.email}
+              </a>
+            ) : null}
             <Button type="button" variant="secondary" onClick={copyDraft}>
               {copied ? "Copied" : "Copy enquiry"}
             </Button>
-            {mailto ? (
-              <a className="inline-flex min-h-11 items-center text-sm font-semibold text-violet" href={mailto}>
-                Open email draft
-              </a>
-            ) : null}
           </div>
         </div>
       ) : null}

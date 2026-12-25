@@ -14,7 +14,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Platform",
   description:
-    "See how Afterloop is designed to coordinate warranty claims, returns, repairs and refunds with policy-guided AI and human review.",
+    "See how ResolvDeck is designed to coordinate warranty claims, returns, repairs and refunds with policy-guided AI and human review.",
   path: "/platform",
 });
 
@@ -62,7 +62,7 @@ export default function PlatformPage() {
               An intelligent after-sales department, under your control.
             </h1>
             <p className="mt-5 text-lg text-slate">
-              Afterloop is designed to manage the journey from a customer complaint to
+              ResolvDeck is designed to manage the journey from a customer complaint to
               troubleshooting, assessment, repair, exchange, return or refund. Your
               policies, purchase records and approvals remain the source of truth.
             </p>

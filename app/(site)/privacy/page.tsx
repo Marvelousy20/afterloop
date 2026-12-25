@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { contact } from "@/lib/config/contact";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How Afterloop handles information entered on this website, including workspace records, portal drafts and contact enquiries.",
+    "How ResolvDeck handles information entered on this website, including workspace records, portal drafts and contact enquiries.",
   path: "/privacy",
 });
 
@@ -27,9 +28,9 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-2xl text-ink">How information is used</h2>
           <p className="mt-3">
-            Information is used to prepare an enquiry draft, keep after-sales records
-            in the business workspace on this device, and save a customer request
-            draft. It is not used to open a claim with a retailer.
+            Information is used to prepare an enquiry for {contact.email}, keep
+            after-sales records in the business workspace on this device, and save a
+            customer request draft. It is not used to open a claim with a retailer.
           </p>
         </section>
         <section>
@@ -54,17 +55,17 @@ export default function PrivacyPage() {
           <h2 className="text-2xl text-ink">Hosting and communications</h2>
           <p className="mt-3">
             Records entered in the workspace or customer portal stay on this device
-            and are not sent to Afterloop as part of those flows. Contact enquiries
-            are prepared as a draft for you to copy. This website does not deliver
-            those messages.
+            and are not sent to ResolvDeck as part of those flows. Contact enquiries
+            are prepared as an email draft addressed to {contact.email}. This website
+            does not deliver those messages.
           </p>
         </section>
         <section>
           <h2 className="text-2xl text-ink">Sharing</h2>
           <p className="mt-3">
-            Afterloop does not share workspace or portal drafts with repair centres,
-            warehouses, logistics partners or merchants from this website. If you copy
-            an enquiry or request draft, sharing is under your control.
+            ResolvDeck does not share workspace or portal drafts with repair centres,
+            warehouses, logistics partners or merchants from this website. If you email
+            an enquiry or copy a request draft, sharing is under your control.
           </p>
         </section>
         <section>
@@ -79,7 +80,11 @@ export default function PrivacyPage() {
           <h2 className="text-2xl text-ink">Your choices</h2>
           <p className="mt-3">
             You can review, edit or delete local workspace records, reset the session,
-            and choose whether to copy an enquiry. For privacy questions, use the{" "}
+            and choose whether to send an enquiry. For privacy questions, email{" "}
+            <a className="font-medium text-violet" href={`mailto:${contact.email}`}>
+              {contact.email}
+            </a>{" "}
+            or use the{" "}
             <Link href="/contact" className="font-medium text-violet">
               Contact page
             </Link>{" "}

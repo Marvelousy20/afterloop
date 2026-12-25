@@ -1,5 +1,5 @@
 export const contact = {
-  email: null as string | null,
+  email: "care@resolvdeck.com" as string | null,
   phone: null as string | null,
   address: null as string | null,
 } as const;

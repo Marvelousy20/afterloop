@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Urgent safety issue",
-  description: "Guidance for urgent product safety issues raised through the Afterloop customer portal.",
+  description: "Guidance for urgent product safety issues raised through the ResolvDeck customer portal.",
   path: "/portal/safety",
 });
 
@@ -20,7 +20,7 @@ export default function SafetyPage() {
           danger.
         </p>
         <p>
-          Afterloop does not provide repair instructions for hazardous faults. Contact
+          ResolvDeck does not provide repair instructions for hazardous faults. Contact
           the merchant or manufacturer and ask for human assistance. Do not attempt to
           open, charge or repair a product that may be unsafe.
         </p>

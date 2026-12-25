@@ -1,6 +1,6 @@
-# Afterloop
+# ResolvDeck
 
-Afterloop is an AI-powered after-sales management platform for retailers, manufacturers and e-commerce businesses. It is designed to coordinate warranty claims, customer complaints, product returns, repairs, replacements and refunds from the first customer request through resolution.
+ResolvDeck is an AI-powered after-sales management platform for retailers, manufacturers and e-commerce businesses. It is designed to coordinate warranty claims, customer complaints, product returns, repairs, replacements and refunds from the first customer request through resolution.
 
 ## Local development
 
@@ -25,4 +25,4 @@ Open [http://localhost:3000](http://localhost:3000).
 - Business workspace: Overview, Cases, Products & policies, Reliability, Settings
 - Customer portal: request draft, saved draft, safety guidance and dispute guidance
 
-Workspace and portal records are kept in the current browser session. See `private/HANDOVER.md` for remaining contact, legal and commercial configuration.
+Workspace and portal records are kept in the current browser session. Contact enquiries are prepared as an email draft to `care@resolvdeck.com`. See `private/HANDOVER.md` for remaining legal and commercial configuration.

@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "About us",
   description:
-    "Afterloop’s mission is to make after-sales care as thoughtful as the sale itself.",
+    "ResolvDeck’s mission is to make after-sales care as thoughtful as the sale itself.",
   path: "/about",
 });
 
@@ -39,7 +39,7 @@ export default function AboutPage() {
               Make after-sales care as thoughtful as the sale itself.
             </h1>
             <p className="mt-5 text-lg text-slate">
-              Afterloop is designed to help businesses resolve product issues with
+              ResolvDeck is designed to help businesses resolve product issues with
               clarity, consistency and accountability.
             </p>
           </div>

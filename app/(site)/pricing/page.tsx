@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Pricing",
   description:
-    "Proposed Afterloop plans for after-sales case volume, reliability analytics and enterprise integrations.",
+    "Proposed ResolvDeck plans for after-sales case volume, reliability analytics and enterprise integrations.",
   path: "/pricing",
 });
 

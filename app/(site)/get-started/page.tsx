@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Get started",
   description:
-    "Set up a local Afterloop business workspace or send a commercial enquiry.",
+    "Set up a local ResolvDeck business workspace or send a commercial enquiry.",
   path: "/get-started",
 });
 

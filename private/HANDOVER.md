@@ -1,12 +1,13 @@
-# Afterloop handover
+# ResolvDeck handover
 
-Public pages do not invent contact, legal or commercial details. The following items still need owner confirmation before launch.
+Public pages do not invent legal or commercial details. The following items still need owner confirmation before launch.
 
 ## Contact
 
-- No official email, phone number or postal address was provided.
-- The contact form prepares a local enquiry draft for copying. It does not deliver messages.
-- Configure a verified contact channel and a real delivery integration before presenting the form as a submitted enquiry.
+- Official contact email: `care@resolvdeck.com`.
+- The contact form prepares an email draft addressed to that inbox. It does not deliver messages from the website.
+- No official phone number or postal address was provided.
+- A real delivery integration is still required before presenting the form as a submitted enquiry.
 
 ## Legal
 

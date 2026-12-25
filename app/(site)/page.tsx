@@ -264,7 +264,7 @@ export default function HomePage() {
               After-sales records can improve the next product decision.
             </h2>
             <p className="mt-4 text-slate">
-              As cases accumulate, Afterloop is designed to help businesses see return
+              As cases accumulate, ResolvDeck is designed to help businesses see return
               reasons, repeat faults, batch patterns and warranty expenditure from their
               own records. Insight is drawn from those records and supports operational
               review.

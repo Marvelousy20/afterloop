@@ -2,7 +2,7 @@ import { ButtonLink } from "@/components/ui/button";
 
 export function CtaPanel({
   title = "Give every product issue a clear path to resolution.",
-  copy = "Set up a business workspace, or tell us how Afterloop should fit your after-sales operation.",
+  copy = "Set up a business workspace, or tell us how ResolvDeck should fit your after-sales operation.",
 }: {
   title?: string;
   copy?: string;

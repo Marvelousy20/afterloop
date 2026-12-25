@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/logo";
+import { contact } from "@/lib/config/contact";
 import { footerNav, site } from "@/lib/config/site";
 
 export function SiteFooter() {
@@ -12,6 +13,11 @@ export function SiteFooter() {
             An intelligent after-sales department for retailers, manufacturers and
             e-commerce businesses.
           </p>
+          {contact.email ? (
+            <a className="block text-sm font-medium text-violet" href={`mailto:${contact.email}`}>
+              {contact.email}
+            </a>
+          ) : null}
         </div>
         <FooterGroup title="Product" items={footerNav.product} />
         <FooterGroup title="Company" items={footerNav.company} />

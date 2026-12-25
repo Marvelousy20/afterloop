@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Afterloop — AI-powered after-sales operations";
+export const alt = "ResolvDeck — AI-powered after-sales operations";
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -55,7 +55,7 @@ export default function OpenGraphImage() {
             </svg>
           </div>
           <div style={{ display: "flex", fontSize: 28, color: "#6554C0", letterSpacing: 2 }}>
-            AFTERLOOP
+            RESOLVDECK
           </div>
         </div>
         <div style={{ display: "flex", fontSize: 68, lineHeight: 1.05, maxWidth: 920 }}>
